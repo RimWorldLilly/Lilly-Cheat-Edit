@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- 모든 건물의 지형 건설 조건을 가장 낮은 단계인 Light로 완화 -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[building]/terrainAffordanceNeeded</xpath>
+    <value>
+      <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    </value>
+  </Operation>
+
+  <!-- 지형 외 별도 배치 조건(지붕 아래 금지, 상호작용 셀 겹침 등)을 검사하는 PlaceWorker 제거 -->
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[building]/placeWorkers</xpath>
+  </Operation>
+
+  <!-- 연구 선행 조건 제거 -->
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[building]/researchPrerequisites</xpath>
+  </Operation>
+
+  <!-- 건설 기술 레벨 요구 조건 제거 -->
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[building]/constructionSkillPrerequisite</xpath>
+  </Operation>
+</Patch>
