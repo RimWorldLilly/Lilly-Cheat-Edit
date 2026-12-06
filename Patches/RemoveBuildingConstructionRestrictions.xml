@@ -8,7 +8,7 @@
     </value>
   </Operation>
 
-  <!-- 지형 외 별도 배치 조건(지붕 아래 금지, 상호작용 셀 겹침 등)을 검사하는 PlaceWorker 제거 -->
+  <!-- 건물 배치 과정에서 실행되는 별도 위치 검사 제거 -->
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/ThingDef[building]/placeWorkers</xpath>
   </Operation>
@@ -21,5 +21,21 @@
   <!-- 건설 기술 레벨 요구 조건 제거 -->
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/ThingDef[building]/constructionSkillPrerequisite</xpath>
+  </Operation>
+
+  <!-- 기존 설정이 있는 모든 건물의 지붕 아래 사용 제한 해제 -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[building]/canBeUsedUnderRoof</xpath>
+    <value>
+      <canBeUsedUnderRoof>true</canBeUsedUnderRoof>
+    </value>
+  </Operation>
+
+  <!-- canBeUsedUnderRoof 항목이 없던 건물에도 지붕 아래 사용 허용 설정 추가 -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[building and not(canBeUsedUnderRoof)]</xpath>
+    <value>
+      <canBeUsedUnderRoof>true</canBeUsedUnderRoof>
+    </value>
   </Operation>
 </Patch>
