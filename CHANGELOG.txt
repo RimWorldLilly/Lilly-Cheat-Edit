@@ -1,3 +1,8 @@
+v1.2.0
+- [수정] 건설 제한 완화 대상에서 게임이 벽으로 판정하는 ThingDef.IsWall 건물 제외
+- [수정] Def 상속 완료 후 C#에서 처리하여 부모 Def를 통해 isWall을 상속받는 벽도 제외
+- [수정] PlaceWorker 및 연구 선행 조건을 삭제 노드 대신 빈 목록으로 처리
+
 v1.1.9
 - [추가] Harmony 패치로 모든 CompScanner 계열 탐색기의 지붕 사용 제한 우회
 - [추가] C# 프로젝트와 Build.bat 구성
