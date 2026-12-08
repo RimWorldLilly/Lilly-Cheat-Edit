@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Lilly Cheat Edit</name>
   <author>Lilly</author>
@@ -18,5 +18,5 @@
     <li>HuaCai.OmniFacilities</li>
   </loadAfter>
   <description>림월드의 각종 건설 및 게임 제한을 완화하는 치트 편의 모드입니다. 벽은 건설 제한 완화 대상에서 제외하며, 지붕 아래에서도 스캐너가 작동하도록 지원합니다.</description>
-  <modVersion>1.2.0</modVersion>
+  <modVersion>1.2.10</modVersion>
 </ModMetaData>
