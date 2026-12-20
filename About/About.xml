@@ -3,20 +3,39 @@
   <name>Lilly Cheat Edit</name>
   <author>Lilly</author>
   <packageId>Lilly.CheatEdit</packageId>
-  <supportedVersions>
-    <li>1.7</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/Lilly-Cheat-Edit</url>
+  <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl></li>
   </modDependencies>
-  <loadAfter>
-    <li>brrainz.harmony</li>
-    <li>HuaCai.OmniFacilities</li>
-  </loadAfter>
-  <description>림월드의 각종 건설 및 게임 제한을 완화하는 치트 편의 모드입니다. 벽은 건설 제한 완화 대상에서 제외하며, 지붕 아래에서도 스캐너가 작동하도록 지원합니다.</description>
-  <modVersion>1.2.10</modVersion>
+  <loadAfter><li>brrainz.harmony</li><li>HuaCai.OmniFacilities</li></loadAfter>
+  <description>림월드의 일부 건설·시설·식물 제한을 완화하는 RimWorld 1.7용 치트 편의 모드입니다. XML 패치와 Harmony 패치를 함께 사용하며, 모든 건물에 무조건 적용하지 않고 게임이 벽으로 판정하는 구조물은 건설 제한 완화 대상에서 제외합니다.
+
+[주요 기능]
+• 건물 건설 제한 완화: Def 상속 처리가 끝난 뒤 건물 ThingDef를 확인하고, 벽이 아닌 건물의 지형 요구 조건을 Light로 낮춥니다. 별도의 PlaceWorker 배치 검사를 제거하고, 연구 선행 조건과 건설 기술 요구를 없애며, 지붕 아래 사용을 허용합니다.
+• 벽 제외: ThingDef.IsWall 판정을 기준으로 벽을 건너뜁니다. 부모 Def에서 벽 속성을 상속한 구조물도 벽으로 판별되면 원래 지형·배치·연구·건설 조건을 유지합니다.
+• 지붕 아래 스캐너 사용: CompScanner 계열 스캐너의 CanUseNow 검사에서 지붕 여부만 우회합니다. 전력 공급, 금지 상태, 플레이어 세력 소유, 맵 배치 등 나머지 사용 조건은 바닐라와 동일하게 확인합니다.
+• 식물 광량 제한 변경: XML 패치로 식물이 빛 때문에 죽는 제한을 제거합니다.
+• 드릴 크기 조정: XML 패치로 관련 드릴 구조물의 크기를 1칸으로 설정합니다.
+
+[적용 범위 및 주의]
+• 건설 제한 완화는 벽이 아닌 건물 Def에 적용됩니다. 벽에는 적용하지 않습니다.
+• 스캐너 패치는 지붕 검사만 우회합니다. 전원이 꺼졌거나 금지 상태이거나 플레이어 소유가 아닌 스캐너를 강제로 사용 가능하게 만들지는 않습니다.
+• 별도의 모드 옵션은 제공하지 않습니다. Harmony가 필요합니다.
+• OmniFacilities는 loadAfter 대상으로 지정되어 있으며, 별도 필수 의존성으로 선언되지는 않습니다.
+
+English
+Lilly Cheat Edit is a RimWorld 1.7 cheat/quality-of-life mod that relaxes selected construction, scanner, drill, and plant restrictions through XML and Harmony patches.
+
+[Features]
+• **Building construction restrictions:** after Def inheritance is resolved, non-wall building ThingDefs receive the Light terrain affordance requirement, an empty PlaceWorker list, no research prerequisites, no construction-skill requirement, and permission to be used under roofs.
+• **Walls are excluded:** the patch checks ThingDef.IsWall, including values inherited from parent Defs. Wall construction and placement restrictions remain unchanged.
+• **Scanners under roofs:** the CompScanner.CanUseNow patch bypasses only the roof check. It preserves the vanilla requirements for map placement, power, forbidden state, and player ownership.
+• **Plants and light:** an XML patch removes the plant restriction that causes plants to die because of light exposure.
+• **Drill footprint:** an XML patch sets the relevant drill structure size to one cell.
+
+There is no separate settings interface. Harmony is required. OmniFacilities is listed in loadAfter but is not declared as a required dependency.
+
+More details &amp; source code: https://github.com/RimWorldLilly/Lilly-Cheat-Edit#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.2.12</modVersion>
 </ModMetaData>
