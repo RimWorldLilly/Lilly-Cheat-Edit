@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Lilly Cheat Edit</name>
   <author>Lilly</author>
   <packageId>Lilly.CheatEdit</packageId>
   <url>https://github.com/RimWorldLilly/Lilly-Cheat-Edit</url>
+  <modIconPath>Lilly_64</modIconPath>
   <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl></li>
@@ -37,5 +38,5 @@ Lilly Cheat Edit is a RimWorld 1.7 cheat/quality-of-life mod that relaxes select
 There is no separate settings interface. Harmony is required. OmniFacilities is listed in loadAfter but is not declared as a required dependency.
 
 More details &amp; source code: https://github.com/RimWorldLilly/Lilly-Cheat-Edit#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.2.12</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.2.14</modVersion>
 </ModMetaData>
