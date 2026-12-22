@@ -20,9 +20,6 @@ namespace Lilly.CheatEdit
 
             new Harmony("lilly.cheatedit").PatchAll(Assembly.GetExecutingAssembly());
 
-            // Def 상속과 모든 모드의 Def 로딩이 끝난 뒤 설정을 적용한다.
-            LongEventHandler.ExecuteWhenFinished(() =>
-                DefSettingsApplier.ApplyIfChanged(settings, force: true));
         }
 
         public override string SettingsCategory()

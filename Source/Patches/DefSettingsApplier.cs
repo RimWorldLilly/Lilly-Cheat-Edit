@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Lilly.CheatEdit;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -10,8 +11,18 @@ namespace Lilly.CheatEdit.Patches
     /// Stores original Def values and applies the user's options on top of them.
     /// This allows settings to be toggled back off without leaving modified Def data behind.
     /// </summary>
+    [StaticConstructorOnStartup]
     internal static class DefSettingsApplier
     {
+        static DefSettingsApplier()
+        {
+            // StaticConstructorOnStartup runs after Def inheritance and loading are complete.
+            if (LillyCheatEditMod.CurrentSettings != null)
+            {
+                ApplyIfChanged(LillyCheatEditMod.CurrentSettings, force: true);
+            }
+        }
+
         private const string GroundScannerDefName = "GroundPenetratingScanner";
         private const string RepairHubDefName = "RH_RepairHub_Large";
 

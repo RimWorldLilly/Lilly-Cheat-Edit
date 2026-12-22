@@ -19,7 +19,7 @@
 |---|---|
 | `About/About.xml` | 모드 정보, Harmony 의존성, 모드 아이콘, 버전 |
 | `Textures/Lilly_64.png` | 모드 및 옵션 항목 아이콘 |
-| `Source/Mod.cs` | Mod 초기화, 설정 UI, Harmony 등록, Def 설정 적용 예약 |
+| `Source/Mod.cs` | Mod 초기화, 설정 UI, Harmony 등록, Def 설정 최초 적용 |
 | `Source/CheatEditSettings.cs` | 저장되는 ModSettings 및 기본값 |
 | `Source/Patches/DefSettingsApplier.cs` | Def 원본 값 보관, 옵션 적용 및 원본 복원 |
 | `Source/Patches/ScannerRoofPatch.cs` | CompScanner.CanUseNow의 지붕 검사 Prefix |
@@ -70,7 +70,7 @@
 ## 4. 설정 적용 및 복원
 
 - ModSettings는 `Scribe_Values.Look`로 저장한다.
-- 모든 Def가 로드된 뒤 `LongEventHandler.ExecuteWhenFinished`에서 최초 적용한다.
+- `[StaticConstructorOnStartup]`으로 Def 상속과 모든 Def 로딩이 끝난 뒤 최초 적용한다.
 - 설정 창에서 체크가 바뀌면 설정 마스크를 비교해 변경된 경우에만 Def 적용 루틴을 실행한다.
 - 각 대상 ThingDef의 원본 값을 한 번 보관한다. 설정이 꺼지면 모드 적용 전 값으로 되돌린 뒤 현재 활성 옵션을 다시 적용한다.
 - 여러 번 적용해도 빈 목록이나 1x1 값이 원본으로 오인되지 않도록 최초 스냅샷을 재사용한다.
