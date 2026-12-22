@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LillyCheatEdit.SettingsCategory>Lilly Cheat Edit</LillyCheatEdit.SettingsCategory>
+  <LillyCheatEdit.SettingsIntro>설정은 Def에 즉시 적용됩니다. 기본값은 기존 모드 동작을 그대로 유지합니다.</LillyCheatEdit.SettingsIntro>
+  <LillyCheatEdit.BuildingSection>건물 건설 제한</LillyCheatEdit.BuildingSection>
+  <LillyCheatEdit.RelaxBuildingTerrain>벽이 아닌 건물의 지형 요구 완화</LillyCheatEdit.RelaxBuildingTerrain>
+  <LillyCheatEdit.RemoveBuildingPlaceWorkers>벽이 아닌 건물의 배치 검사 제거</LillyCheatEdit.RemoveBuildingPlaceWorkers>
+  <LillyCheatEdit.RemoveBuildingResearch>벽이 아닌 건물의 연구 선행 조건 제거</LillyCheatEdit.RemoveBuildingResearch>
+  <LillyCheatEdit.RemoveBuildingSkill>벽이 아닌 건물의 건설 기술 요구 제거</LillyCheatEdit.RemoveBuildingSkill>
+  <LillyCheatEdit.AllowBuildingsUnderRoof>벽이 아닌 건물을 지붕 아래에서 사용할 수 있도록 허용</LillyCheatEdit.AllowBuildingsUnderRoof>
+  <LillyCheatEdit.ScannerSection>스캐너 작동</LillyCheatEdit.ScannerSection>
+  <LillyCheatEdit.ScannerIgnoreRoof>스캐너가 지붕 아래에서도 작동하도록 허용</LillyCheatEdit.ScannerIgnoreRoof>
+  <LillyCheatEdit.PlantSection>식물 광량 제한</LillyCheatEdit.PlantSection>
+  <LillyCheatEdit.PlantsIgnoreLight>빛 때문에 식물이 죽지 않도록 설정</LillyCheatEdit.PlantsIgnoreLight>
+  <LillyCheatEdit.DrillSection>지하 투과 스캐너</LillyCheatEdit.DrillSection>
+  <LillyCheatEdit.GroundScannerSize>스캐너 설치 크기를 1x1로 변경</LillyCheatEdit.GroundScannerSize>
+  <LillyCheatEdit.GroundScannerGraphic>스캐너 그래픽 표시 크기를 1x1로 변경</LillyCheatEdit.GroundScannerGraphic>
+  <LillyCheatEdit.GroundScannerInteraction>스캐너 상호작용 칸을 북쪽으로 이동</LillyCheatEdit.GroundScannerInteraction>
+  <LillyCheatEdit.GroundScannerRoof>지하 투과 스캐너를 지붕 아래에서도 사용할 수 있도록 허용</LillyCheatEdit.GroundScannerRoof>
+  <LillyCheatEdit.GroundScannerPlaceWorkers>스캐너의 별도 배치 검사 제거</LillyCheatEdit.GroundScannerPlaceWorkers>
+  <LillyCheatEdit.GroundScannerTerrain>스캐너의 지형 요구를 Light로 완화</LillyCheatEdit.GroundScannerTerrain>
+  <LillyCheatEdit.RepairHubSection>수리 허브(선택 모드 Def)</LillyCheatEdit.RepairHubSection>
+  <LillyCheatEdit.RepairHubSize>수리 허브 설치 크기를 1x1로 변경</LillyCheatEdit.RepairHubSize>
+  <LillyCheatEdit.RepairHubGraphic>수리 허브 그래픽 표시 크기를 1x1로 변경</LillyCheatEdit.RepairHubGraphic>
+  <LillyCheatEdit.OmniSection>OmniFacilities 타워(선택 모드 Def)</LillyCheatEdit.OmniSection>
+  <LillyCheatEdit.OmniSize>지원되는 OmniFacilities 타워 설치 크기를 1x1로 변경</LillyCheatEdit.OmniSize>
+  <LillyCheatEdit.OmniGraphic>지원되는 OmniFacilities 타워 그래픽 표시 크기를 1x1로 변경</LillyCheatEdit.OmniGraphic>
+</LanguageData>

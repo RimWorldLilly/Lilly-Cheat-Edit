@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LillyCheatEdit.SettingsCategory>Lilly Cheat Edit</LillyCheatEdit.SettingsCategory>
+  <LillyCheatEdit.SettingsIntro>Changes are applied to game Defs immediately. Defaults preserve the mod's previous behavior.</LillyCheatEdit.SettingsIntro>
+  <LillyCheatEdit.BuildingSection>Building construction restrictions</LillyCheatEdit.BuildingSection>
+  <LillyCheatEdit.RelaxBuildingTerrain>Relax terrain requirement for non-wall buildings</LillyCheatEdit.RelaxBuildingTerrain>
+  <LillyCheatEdit.RemoveBuildingPlaceWorkers>Remove placement-worker restrictions from non-wall buildings</LillyCheatEdit.RemoveBuildingPlaceWorkers>
+  <LillyCheatEdit.RemoveBuildingResearch>Remove research prerequisites from non-wall buildings</LillyCheatEdit.RemoveBuildingResearch>
+  <LillyCheatEdit.RemoveBuildingSkill>Remove construction skill requirement from non-wall buildings</LillyCheatEdit.RemoveBuildingSkill>
+  <LillyCheatEdit.AllowBuildingsUnderRoof>Allow non-wall buildings to be used under roofs</LillyCheatEdit.AllowBuildingsUnderRoof>
+  <LillyCheatEdit.ScannerSection>Scanner operation</LillyCheatEdit.ScannerSection>
+  <LillyCheatEdit.ScannerIgnoreRoof>Allow scanners to operate under roofs</LillyCheatEdit.ScannerIgnoreRoof>
+  <LillyCheatEdit.PlantSection>Plant light restriction</LillyCheatEdit.PlantSection>
+  <LillyCheatEdit.PlantsIgnoreLight>Prevent plants from dying due to light exposure</LillyCheatEdit.PlantsIgnoreLight>
+  <LillyCheatEdit.DrillSection>Ground Penetrating Scanner</LillyCheatEdit.DrillSection>
+  <LillyCheatEdit.GroundScannerSize>Set scanner footprint to 1x1</LillyCheatEdit.GroundScannerSize>
+  <LillyCheatEdit.GroundScannerGraphic>Set scanner graphic draw size to 1x1</LillyCheatEdit.GroundScannerGraphic>
+  <LillyCheatEdit.GroundScannerInteraction>Move scanner interaction cell to the north</LillyCheatEdit.GroundScannerInteraction>
+  <LillyCheatEdit.GroundScannerRoof>Allow the Ground Penetrating Scanner to be used under roofs</LillyCheatEdit.GroundScannerRoof>
+  <LillyCheatEdit.GroundScannerPlaceWorkers>Remove scanner placement-worker restrictions</LillyCheatEdit.GroundScannerPlaceWorkers>
+  <LillyCheatEdit.GroundScannerTerrain>Lower scanner terrain requirement to Light</LillyCheatEdit.GroundScannerTerrain>
+  <LillyCheatEdit.RepairHubSection>Repair Hub (optional mod Def)</LillyCheatEdit.RepairHubSection>
+  <LillyCheatEdit.RepairHubSize>Set Repair Hub footprint to 1x1</LillyCheatEdit.RepairHubSize>
+  <LillyCheatEdit.RepairHubGraphic>Set Repair Hub graphic draw size to 1x1</LillyCheatEdit.RepairHubGraphic>
+  <LillyCheatEdit.OmniSection>OmniFacilities towers (optional mod Defs)</LillyCheatEdit.OmniSection>
+  <LillyCheatEdit.OmniSize>Set supported OmniFacilities tower footprints to 1x1</LillyCheatEdit.OmniSize>
+  <LillyCheatEdit.OmniGraphic>Set supported OmniFacilities tower graphics to 1x1</LillyCheatEdit.OmniGraphic>
+</LanguageData>
