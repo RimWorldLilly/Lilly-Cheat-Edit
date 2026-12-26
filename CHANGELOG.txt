@@ -1,3 +1,6 @@
+v1.3.18
+- [문서/About] 건물·스캐너·식물·Ground Penetrating Scanner·선택 모드 시설 설정을 실제 README 기준으로 한·영 상세화하고 벽 제외 및 선택 의존성 조건 명시.
+
 v1.3.17
 - [라이선스] 자체 제작 저작물에 GNU GPL v3.0 only (GPL-3.0-only) 적용 및 정식 LICENSE 전문 추가
 - [문서/About] 한국어·영어 저작권 및 라이선스 고지와 LICENSE 전문 링크 추가
